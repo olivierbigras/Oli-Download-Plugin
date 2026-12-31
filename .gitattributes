@@ -15,3 +15,6 @@ package*.json     export-ignore
 .distignore       export-ignore
 .gitattributes    export-ignore
 *.md              export-ignore
+*.MD              export-ignore
+*.Md              export-ignore
+*.mD              export-ignore

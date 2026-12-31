@@ -2,6 +2,12 @@
 
 All notable changes to Oli Download Plugin are documented here.
 
+## Unreleased
+
+### Packaging
+
+- Extend the Markdown exclusion for the distributable ZIP to uppercase and mixed-case extensions (.MD, .Md, .mD). Lowercase `.md` files have already been excluded since 0.1.5. `readme.txt` and `LICENSE` remain in the archive.
+
 ## 0.1.5 — 2026-10-21
 
 ### Packaging
