@@ -16,3 +16,6 @@ package*.json
 .gitattributes
 *.md
 /.wordpress-org
+
+# Aucun fichier Markdown dans le paquet de distribution.
+*.markdown
